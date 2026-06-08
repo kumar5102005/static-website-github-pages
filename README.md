@@ -6,7 +6,7 @@
 - Enabled GitHub Pages to host it live for free
 
 ## Live Site
-[Click here to view][(https://kumar5102005.github.io/static-website-github-pages/)]
+[Click here to view](https://kumar5102005.github.io/static-website-github-pages/)
 
 ## Tools Used
 - GitHub Pages
